@@ -1,3 +1,4 @@
 LibreOffice
 GIMP
 VLC
+Firefox
